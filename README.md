@@ -18,8 +18,9 @@ The project involved developing a centralised Python-based controller applicatio
 The system integrates industrial robotics, asynchronous machine communication, custom electromechanical mechanisms and a graphical operator interface.
 
 Mechanical modifications and supporting automation mechanisms were also designed to enable the integration of existing testing equipment into the robotic cell.
-<img width="1127" height="675" alt="Screenshot 2025-12-03 201917" src="https://github.com/user-attachments/assets/c39bd637-4586-40eb-bcdf-f1ddd36ed15a" />
-
+<p align="center">
+  <img width="700" alt="Screenshot 2025-10-07 154127" src="https://github.com/user-attachments/assets/9c22f421-d86f-44a9-957a-9e3480afc36b" />
+</p>
 ---
 
 ## 🎬 System Demonstration
