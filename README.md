@@ -19,7 +19,8 @@ The system integrates industrial robotics, asynchronous machine communication, c
 
 Mechanical modifications and supporting automation mechanisms were also designed to enable the integration of existing testing equipment into the robotic cell.
 <p align="center">
-  <img width="700" alt="Screenshot 2025-10-07 154127" src="https://github.com/user-attachments/assets/9c22f421-d86f-44a9-957a-9e3480afc36b" />
+  <img width="700" height="716" alt="Screenshot 2025-10-09 172243" src="https://github.com/user-attachments/assets/e2cebcdc-f745-4a03-a084-e0c57ec541a5" />
+
 </p>
 ---
 
